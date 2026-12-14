@@ -58,7 +58,7 @@
 
 本プライバシーポリシーに関するお問い合わせは、以下の方法でお願いいたします：
 
-* GitHub Issues: https://github.com/tnisizawa/rt-receipt-ext
+* GitHub Issues: https://github.com/tnisizawa/rt_receipt_ext
 * メール: nisizawa@gmail.com
 
 ## 9. プライバシーポリシーの更新
